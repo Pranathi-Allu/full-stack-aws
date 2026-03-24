@@ -2,7 +2,7 @@ version: '3.8'
 
 services:
   backend:
-    build: ./backend
+    image: allupranathi10/2023bcd0065_backend
     container_name: backend
     ports:
       - "5000:5000"
@@ -10,7 +10,7 @@ services:
       - app-network
 
   frontend:
-    build: ./frontend
+    image: allupranathi10/2023bcd0065_frontend
     container_name: frontend
     ports:
       - "80:80"
